@@ -1,4 +1,4 @@
-# Ruobin-Sun
+# Ruobin Sun
 
 **Undergraduate Student | Exploring AI for Engineering, Machine Learning, and Scientific Computing**
 
